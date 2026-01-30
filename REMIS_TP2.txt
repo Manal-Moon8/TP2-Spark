@@ -1,0 +1,9 @@
+TP2 – Big Data / Apache Spark
+
+Contenu remis :
+- Spark Batch (WordCount) en mode local et YARN
+- Spark Structured Streaming avec socket
+- Résultats validés (_SUCCESS et micro-batches)
+
+Statut :
+TP2 réalisé avec succès.
